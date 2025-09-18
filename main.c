@@ -5,14 +5,14 @@
 
 int main(void)
 {
-	char c, d;
+	int ja, mo;
+	printf("enter bunja : ");
+	scanf("%d", &ja);
 	
-	printf("enter a character : ");
-	scanf("%c", &c);
+	printf("enter bunmo : ");
+	scanf("%d", &mo);
 	
-	d = c + 1;
-	
-	printf("the next character of %c (%i) is %c (%i).\n", c, c, d, d);
+	printf("the result is %f\n", (float)ja/mo);
 	
 	return 0;
 	
